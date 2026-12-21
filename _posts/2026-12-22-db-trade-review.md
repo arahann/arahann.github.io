@@ -11,7 +11,13 @@ description: 11/12 눌림에서 사서 12/02 절반 익절, 12/11 자동감시 �
 ![DB 일봉과 매매 지점](/assets/img/posts/db-012030-trade.svg){: width="900" height="460" }
 _빨간 점 매수, 파란 점 매도. 보라 점선은 종가 손절선이 올라간 자취. 봉은 시간외(NXT) 포함 통합 시세라 본문의 정규장 종가와 몇십 원 다를 수 있다._
 
-움직이는 차트는 [트레이딩뷰 DB(KRX:012030)](https://kr.tradingview.com/symbols/KRX-012030/)에서 볼 수 있다.
+아래는 마우스로 확대·이동하며 볼 수 있는 차트다. 화살표가 매수·매도 지점.
+
+<div id="db-012030-chart" style="width:100%;height:420px;"></div>
+<script src="/assets/lib/lightweight-charts/lightweight-charts.standalone.production.js"></script>
+<script src="/assets/js/posts/db-012030-chart.js"></script>
+
+_차트: [TradingView Lightweight Charts](https://www.tradingview.com/lightweight-charts/). 시세는 2026-12-21 까지. 최신 시세는 [트레이딩뷰 DB(KRX:012030)](https://kr.tradingview.com/symbols/KRX-012030/)에서._
 
 ## 1. 왜 샀나
 - 10월 말 기준 DB는 150일 이동평균을 뚫고 올라선 뒤 그 선이 위로 꺾인 상태(와인스타인 2단계)였다. 3개월 동안 약 60% 올랐다.
